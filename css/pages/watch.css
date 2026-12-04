@@ -1,0 +1,137 @@
+/* Hallmark · shape: photographic index · genre: editorial · theme: Bone and moss · job: hire · hero: poster · nav: edge-aligned wordmark, inline links, one contact action · footer: dark mast with contact and three link columns · imagery: field photographs and records · surface: bone paper and near-black green ink · axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Watch page composition. */
+
+.watch-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.62fr) minmax(0, 1.38fr);
+  gap: var(--space-9);
+  align-items: center;
+}
+
+.watch-intro__figure {
+  min-width: 0;
+}
+
+.watch-intro__copy h2 {
+  max-width: 16ch;
+  font-size: var(--display-2);
+}
+
+.watch-intro__copy .lede {
+  max-width: 46ch;
+  margin-top: var(--space-4);
+}
+
+.watch-intro__copy .prose {
+  margin-top: var(--space-5);
+}
+
+.watch-intro__copy .btn {
+  margin-top: var(--space-6);
+}
+
+.watch-intro .stat-row {
+  grid-column: 1 / -1;
+  margin-top: var(--space-8);
+}
+
+.format-list {
+  border-top: 1px solid var(--line-ink);
+}
+
+.format-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: var(--space-6);
+  align-items: start;
+  padding-block: var(--space-6);
+  border-bottom: 1px solid var(--line-ink);
+}
+
+.format-row h3 {
+  max-width: 18ch;
+  font-size: var(--text-lg);
+}
+
+.format-row p {
+  max-width: 52ch;
+  color: var(--muted-ink);
+  font-size: var(--text-base);
+}
+
+.watch-recent {
+  padding-block: var(--space-11);
+}
+
+.watch-source {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  align-items: baseline;
+  margin-top: var(--space-5);
+}
+
+.watch-channel {
+  padding-block: var(--space-11);
+}
+
+.watch-note {
+  margin-top: var(--space-3);
+}
+
+.watch-cta {
+  padding-block: var(--space-11);
+  border-top: 1px solid var(--line);
+}
+
+.watch-cta__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.watch-cta h2 {
+  max-width: 16ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.watch-cta p {
+  max-width: 45ch;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.watch-cta .btn-row {
+  justify-content: flex-end;
+}
+
+@media (max-width: 899px) {
+  .watch-intro,
+  .watch-cta__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+
+  .watch-intro__figure {
+    max-width: 26rem;
+  }
+
+  .watch-cta .btn-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 719px) {
+  .format-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+
+  .watch-recent,
+  .watch-channel,
+  .watch-cta {
+    padding-block: var(--space-9);
+  }
+}

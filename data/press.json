@@ -1,0 +1,60 @@
+{
+  "updated": "2026-12-03",
+  "note": "Selected appearances and recognition. Listings describe public roles and invitations only; no payment, endorsement or partnership is implied.",
+  "items": [
+    {
+      "id": "hitz",
+      "date": "2026-11-26",
+      "displayDate": "26 Nov 2026",
+      "title": "Live on DaybreakHitz",
+      "source": "Hitz 103.9 FM",
+      "type": "Radio",
+      "desc": "An on-air conversation with Hitz 103.9 FM, Accra."
+    },
+    {
+      "id": "olympics",
+      "date": "2026-11-14",
+      "displayDate": "Oct to Nov 2026",
+      "title": "Content contributor & producer, Dakar 2026 Youth Olympic Games",
+      "source": "Olympics.com",
+      "type": "Recognition",
+      "desc": "Part of the Olympics.com content team for the Dakar 2026 Youth Olympic Games, contributing and producing coverage across the Games."
+    },
+    {
+      "id": "powerlist",
+      "date": "2026-10-22",
+      "displayDate": "22 Oct 2026",
+      "title": "Top 50 New Media Powerlist 2026",
+      "source": "Avance Media & WatsUp TV",
+      "type": "Award",
+      "desc": "Named among 50 new-media practitioners recognised across Ghana's digital media landscape."
+    },
+    {
+      "id": "pulse",
+      "date": "2026-03-20",
+      "displayDate": "20 Mar 2026",
+      "title": "Pulse Ghana interview",
+      "source": "Pulse Ghana",
+      "type": "Digital",
+      "desc": "A conversation around Stonebwoy, music and the culture that travels with both."
+    },
+    {
+      "id": "onua",
+      "date": "2026-03-16",
+      "displayDate": "16 Mar 2026",
+      "title": "Ghanaian history on air",
+      "source": "Onua FM",
+      "type": "Radio",
+      "desc": "On air with Onua FM, discussing Ghanaian history and the stories behind the national record."
+    },
+    {
+      "id": "masterminds",
+      "date": "2026-01-07",
+      "displayDate": "7 Jan 2026",
+      "title": "Episode 35",
+      "source": "Masterminds Podcast",
+      "type": "Podcast",
+      "desc": "Guest on Episode 35 of the Masterminds Podcast."
+    }
+  ]
+}

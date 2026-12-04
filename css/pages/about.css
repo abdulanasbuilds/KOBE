@@ -1,0 +1,318 @@
+/* Hallmark · shape: photographic index · genre: editorial · theme: Bone and moss · job: hire · hero: poster · nav: edge-aligned wordmark, inline links, one contact action · footer: dark mast with contact and three link columns · imagery: field photographs and records · surface: bone paper and near-black green ink · axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* About page composition. */
+
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.about-main {
+  min-width: 0;
+}
+
+.about-main h2,
+.about-split h2,
+.about-now h2 {
+  max-width: 18ch;
+  font-size: var(--display-2);
+}
+
+.about-now h2 {
+  max-width: 12ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.about-main .prose {
+  margin-top: var(--space-5);
+}
+
+.about-aside {
+  display: grid;
+  gap: var(--space-6);
+  min-width: 0;
+}
+
+.about-aside .text-link {
+  justify-self: start;
+}
+
+.about-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.about-split__body p {
+  max-width: 58ch;
+  color: var(--fg);
+}
+
+.about-split__body p + p {
+  margin-top: var(--space-4);
+}
+
+.about-split__body .media {
+  margin-top: var(--space-6);
+}
+
+.about-now {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.about-now__body {
+  max-width: 42ch;
+}
+
+.about-now .prose p {
+  color: var(--fg);
+  font-size: var(--text-lg);
+  line-height: 1.5;
+}
+
+.about-now .prose p + p {
+  margin-top: var(--space-4);
+}
+
+.about-now .text-link {
+  display: inline-block;
+  margin-top: var(--space-6);
+}
+
+.method-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.method-intro h2 {
+  max-width: 12ch;
+  font-size: var(--display-2);
+}
+
+.method-intro .lede {
+  margin-top: var(--space-5);
+  color: var(--muted-ink);
+}
+
+.principles {
+  border-top: 1px solid var(--line-ink);
+}
+
+.principle {
+  display: grid;
+  grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+  gap: var(--space-5);
+  align-items: start;
+  padding-block: var(--space-5);
+  border-bottom: 1px solid var(--line-ink);
+}
+
+.principle h3 {
+  font-size: var(--text-md);
+}
+
+.principle p {
+  max-width: 46ch;
+  color: var(--muted-ink);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.name-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+  gap: var(--space-9);
+  align-items: start;
+}
+
+.name-intro h2 {
+  max-width: 10ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.name-intro .lede {
+  margin-top: var(--space-5);
+  color: var(--muted);
+}
+
+.name-body .prose p {
+  color: var(--fg);
+}
+
+.name-body .prose + .prose {
+  margin-top: var(--space-5);
+}
+
+.proverb {
+  margin-block: var(--space-7);
+  padding-block: var(--space-5);
+  border-block: 1px solid var(--line);
+}
+
+.proverb p {
+  max-width: 45ch;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.proverb footer {
+  margin-top: var(--space-3);
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+}
+
+.about-proverb {
+  padding-block: var(--space-11);
+  overflow: clip;
+}
+
+.proverb--band {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.proverb--band p {
+  max-width: 28ch;
+  color: var(--paper);
+  font-size: clamp(2.5rem, 6vw, 5.6rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.proverb--band footer {
+  max-width: 46ch;
+  margin-top: var(--space-6);
+  color: var(--moss-light);
+  font-size: var(--text-sm);
+}
+
+.timeline {
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  padding-block: var(--space-5);
+  border-top: 1px solid var(--line);
+}
+
+.timeline__year {
+  color: var(--muted);
+  font-size: var(--text-xs);
+  line-height: 1.6;
+}
+
+.timeline__body {
+  min-width: 0;
+}
+
+.timeline__body h3 {
+  font-size: var(--text-md);
+}
+
+.timeline__body p {
+  max-width: 58ch;
+  margin-top: var(--space-2);
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: 1.6;
+}
+
+.about-closing {
+  padding-block: var(--space-11);
+  border-top: 1px solid var(--line);
+}
+
+.about-closing__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.about-closing h2 {
+  max-width: 17ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.about-closing p {
+  max-width: 45ch;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.about-closing .btn-row {
+  justify-content: flex-end;
+}
+
+@media (max-width: 899px) {
+  .about-intro,
+  .about-split,
+  .about-now,
+  .method-layout,
+  .name-layout,
+  .about-closing__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+
+  .about-aside {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .about-aside .figure {
+    align-self: start;
+  }
+
+  .about-closing .btn-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 719px) {
+  .about-aside {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  .principle {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+
+  .timeline__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+  }
+
+  .timeline__year {
+    font-size: var(--text-xs);
+  }
+
+  .about-closing {
+    padding-block: var(--space-9);
+  }
+
+  .about-proverb {
+    padding-block: var(--space-9);
+  }
+
+  .proverb--band p {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+}

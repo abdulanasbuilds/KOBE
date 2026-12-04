@@ -1,0 +1,118 @@
+/* Hallmark · shape: photographic index · genre: editorial · theme: Bone and moss · job: hire · hero: poster · nav: edge-aligned wordmark, inline links, one contact action · footer: dark mast with contact and three link columns · imagery: field photographs and records · surface: bone paper and near-black green ink · axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Press page composition. */
+
+.press-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--space-9);
+  align-items: center;
+}
+
+.press-feature__figure {
+  min-width: 0;
+}
+
+.press-feature__copy h2 {
+  max-width: 16ch;
+  font-size: var(--display-2);
+}
+
+.press-feature__copy .prose {
+  margin-top: var(--space-5);
+}
+
+.press-feature__copy .text-link {
+  display: inline-block;
+  margin-top: var(--space-5);
+}
+
+.press-index {
+  padding-block: var(--space-11);
+}
+
+.press-index .section-head {
+  margin-bottom: var(--space-7);
+}
+
+.press-index__note {
+  margin-top: var(--space-4);
+}
+
+.press-kit {
+  padding-block: var(--space-11);
+}
+
+.press-kit__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.press-kit h2 {
+  max-width: 18ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.press-kit p {
+  max-width: 54ch;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.press-kit .btn-row {
+  justify-content: flex-end;
+}
+
+.press-closing {
+  padding-block: var(--space-11);
+  border-top: 1px solid var(--line);
+}
+
+.press-closing__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.press-closing h2 {
+  max-width: 17ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.press-closing p {
+  max-width: 45ch;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.press-closing .btn-row {
+  justify-content: flex-end;
+}
+
+@media (max-width: 899px) {
+  .press-feature,
+  .press-kit__grid,
+  .press-closing__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-7);
+  }
+
+  .press-feature__figure {
+    max-width: 30rem;
+  }
+
+  .press-kit .btn-row,
+  .press-closing .btn-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 719px) {
+  .press-index,
+  .press-kit,
+  .press-closing {
+    padding-block: var(--space-9);
+  }
+}

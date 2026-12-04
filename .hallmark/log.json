@@ -1,0 +1,35 @@
+[
+ {
+  "mode": "build",
+  "scope": "site",
+  "shape": "photographic index",
+  "theme": "Bone and moss",
+  "axes": "light / high-contrast serif / cool",
+  "hero": "poster",
+  "nav": "edge-aligned wordmark, inline links, one contact action",
+  "footer": "dark mast with contact and three link columns",
+  "imagery": "field photographs and records",
+  "photos": [
+   "kobe-boujee-city-plaza-portrait",
+   "kobe-boujee-dakar-2026-media",
+   "kobe-boujee-headphones-studio-portrait",
+   "kobe-boujee-red-backdrop-studio",
+   "kobe-boujee-tv-interview",
+   "kobe-boujee-white-blazer-portrait",
+   "press-ghana-media-feature"
+  ],
+  "entry": "Photographic index: poster hero, featured record, recognition, channels, closing.",
+  "fingerprint": "Left-margin|Asymmetric spans|Hairline rule|Solid|Tightly cropped to the grid|None",
+  "sections": [
+   "Poster hero",
+   "Selected work",
+   "Recognition",
+   "Channels",
+   "Closing"
+  ],
+  "signature": "The poster hero: portrait, name and sourced channel figures on near-black, followed by a record index built like an archive.",
+  "waived": [],
+  "prompt": "Build a premium personal-brand website for Kobe Boujee across Home, About, Stories, Watch, Press, Collaborations and Media kit. Luxury editorial direction: black and bone, high-contrast serif display, dramatic portrait photography, quiet motion. Make it credible and useful: verified work and press, a direct contact path, no invented metrics, testimonials, logos, rates or domains. Natural, specific first-person writing that does not read as AI-generated.",
+  "date": "2026-12-04"
+ }
+]

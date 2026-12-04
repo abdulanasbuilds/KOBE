@@ -1,0 +1,99 @@
+/* Hallmark · shape: photographic index · genre: editorial · theme: Bone and moss · job: hire · hero: poster · nav: edge-aligned wordmark, inline links, one contact action · footer: dark mast with contact and three link columns · imagery: field photographs and records · surface: bone paper and near-black green ink · axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Stories page composition. */
+
+.stories-index {
+  margin-top: var(--space-11);
+  padding-block: var(--space-5) var(--space-11);
+}
+
+.stories-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: var(--space-8);
+  align-items: end;
+  margin-bottom: var(--space-7);
+}
+
+.stories-intro h2 {
+  max-width: 18ch;
+  font-size: var(--display-2);
+}
+
+.stories-intro p {
+  max-width: 45ch;
+  color: var(--muted);
+  font-size: var(--text-sm);
+  line-height: 1.55;
+}
+
+.stories-index .work-list {
+  margin-top: var(--space-6);
+}
+
+.stories-source {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-6);
+  align-items: baseline;
+  margin-top: var(--space-5);
+}
+
+.stories-closing {
+  margin-top: var(--space-6);
+  padding-block: var(--space-11);
+  border-top: 1px solid var(--line);
+}
+
+
+.stories-closing__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--space-8);
+  align-items: end;
+}
+
+.stories-closing h2 {
+  max-width: 17ch;
+  font-size: clamp(2.6rem, 6vw, 4.5rem);
+}
+
+.stories-closing p {
+  max-width: 45ch;
+  margin-top: var(--space-4);
+  color: var(--muted);
+}
+
+.stories-closing .btn-row {
+  justify-content: flex-end;
+}
+
+@media (max-width: 899px) {
+  .stories-intro,
+  .stories-closing__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5);
+  }
+
+  .stories-closing .btn-row {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 719px) {
+  .stories-index {
+    padding-block: var(--space-3) var(--space-9);
+  }
+
+  .stories-intro {
+    margin-bottom: var(--space-5);
+  }
+
+  .stories-intro p {
+    max-width: 52ch;
+  }
+
+  .stories-closing {
+    padding-block: var(--space-9);
+  }
+}

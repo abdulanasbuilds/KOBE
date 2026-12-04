@@ -1,0 +1,10 @@
+# Local reference mirror and audit artifacts
+yes-theory-rebuild/
+_dev/
+_shots/
+_lintsite/
+.hallmark/shots/
+
+# Operating-system noise
+.DS_Store
+Thumbs.db

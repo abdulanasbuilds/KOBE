@@ -1,0 +1,124 @@
+/* Hallmark · shape: photographic index · genre: editorial · theme: Bone and moss · job: hire · hero: poster · nav: edge-aligned wordmark, inline links, one contact action · footer: dark mast with contact and three link columns · imagery: field photographs and records · surface: bone paper and near-black green ink · axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · dismissed 41 · --field-bg is the ink theme's field surface, never a text ground; --fg becomes paper inside theme-ink */
+:root {
+  color-scheme: light;
+
+  /* Type */
+  --font-display: "Bodoni Moda", Georgia, "Times New Roman", serif;
+  --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+
+  /* Colour roles. Every raw colour in the site lives in this block. */
+  --ink: #151815;
+  --ink-soft: #1d211c;
+  --ink-deep: #101310;
+  --paper: #f1eee6;
+  --paper-warm: #e9e4d9;
+  --paper-deep: #dfd9cc;
+  --paper-bright: #f8f5ee;
+  --moss: #3f5b45;
+  --moss-deep: #2e4434;
+  --moss-light: #b8c6ad;
+  --moss-wash: #dfe5d9;
+  --muted: #5f5b52;
+  --muted-ink: #b8b2a7;
+  --line: #d2ccc0;
+  --line-strong: #b6afa2;
+  --line-ink: #343a32;
+  --line-ink-strong: #4b5447;
+  --focus: #2f5038;
+  --focus-ink: #c5d7c4;
+  --error: #7d3428;
+  --error-ink: #e0a294;
+  --field-bg: #1b1f1a;
+  --field-border: #64705f;
+  --selection: #cbd8c4;
+  --selection-ink: #151815;
+  --shadow: 0 24px 60px rgba(18, 21, 17, 0.12);
+  --scrim: rgba(15, 18, 14, 0.74);
+  --print-paper: #fbf8f1;
+  --print-ink: #151815;
+  --print-line: #c9c2b5;
+
+  /* Theme mapping. Components read these, never the raw roles. */
+  --bg: var(--paper);
+  --fg: var(--ink);
+  --muted-on: var(--muted);
+  --surface: var(--paper-warm);
+  --accent-on: var(--moss);
+  --line-on: var(--line);
+  --line-on-strong: var(--line-strong);
+  --focus-on: var(--focus);
+  --error-on: var(--error);
+  --field-bg-on: var(--field-bg);
+  --field-border-on: var(--field-border);
+
+  /* Type scale. Body never below 16px. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1.0625rem;
+  --text-md: 1.1875rem;
+  --text-lg: clamp(1.25rem, 1.8vw, 1.5rem);
+  --display-1: clamp(3.35rem, 6.2vw, 5.9rem);
+  --display-2: clamp(2.45rem, 4.3vw, 3.8rem);
+  --display-3: clamp(1.65rem, 2.1vw, 2rem);
+  --measure: 65ch;
+
+  /* Space scale. Every padding, margin and gap uses one of these. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 40px;
+  --space-8: 48px;
+  --space-9: 56px;
+  --space-10: 64px;
+  --space-11: 80px;
+  --space-12: 96px;
+  --space-13: 128px;
+  --space-14: 144px;
+  --space-section: var(--space-13);
+
+  /* Frame */
+  --shell: 1240px;
+  --shell-narrow: 860px;
+  --gutter: 24px;
+  --header-height: 72px;
+  --radius: 18px;
+  --radius-small: 6px;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.theme-ink {
+  color-scheme: dark;
+  background: var(--ink);
+  color: var(--paper);
+  --bg: var(--ink);
+  --fg: var(--paper);
+  --muted-on: var(--muted-ink);
+  --surface: var(--ink-soft);
+  --accent-on: var(--moss-light);
+  --line-on: var(--line-ink);
+  --line-on-strong: var(--line-ink-strong);
+  --focus-on: var(--focus-ink);
+  --error-on: var(--error-ink);
+  --field-bg-on: var(--field-bg);
+  --field-border-on: var(--field-border);
+}
+
+.theme-warm {
+  background: var(--paper-warm);
+  color: var(--ink);
+  --bg: var(--paper-warm);
+  --surface: var(--paper);
+  --line-on: var(--line);
+}
+
+@media (max-width: 719px) {
+  :root {
+    --gutter: 20px;
+    --space-section: var(--space-11);
+    --header-height: 64px;
+  }
+}
