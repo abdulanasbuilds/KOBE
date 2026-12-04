@@ -2,36 +2,11 @@
 (function () {
   "use strict";
 
-  const header = document.querySelector("[data-header]");
   const menu = document.querySelector("[data-menu]");
   const openButton = document.querySelector("[data-menu-open]");
   const closeButton = document.querySelector("[data-menu-close]");
   let lastFocused = null;
 
-  /* Header gains a denser background after the first scroll. */
-  if (header) {
-    let ticking = false;
-
-    const updateHeader = function () {
-      header.classList.toggle("is-scrolled", window.scrollY > 8);
-      ticking = false;
-    };
-
-    window.addEventListener(
-      "scroll",
-      function () {
-        if (!ticking) {
-          window.requestAnimationFrame(updateHeader);
-          ticking = true;
-        }
-      },
-      { passive: true }
-    );
-
-    updateHeader();
-  }
-
-  /* Mark the active page in both navigation surfaces. */
   const normalise = function (value) {
     let path = value.replace(/index\.html$/, "");
     if (path.length > 1) path = path.replace(/\/$/, "");
@@ -39,12 +14,11 @@
   };
 
   const current = normalise(window.location.pathname);
-  document
-    .querySelectorAll(".primary-nav a, .menu-nav__list a")
-    .forEach(function (link) {
-      const target = normalise(new URL(link.href, window.location.origin).pathname);
-      if (target === current) link.setAttribute("aria-current", "page");
-    });
+
+  document.querySelectorAll(".site-nav a, .menu__nav a").forEach(function (link) {
+    const target = normalise(new URL(link.href, window.location.origin).pathname);
+    if (target === current) link.setAttribute("aria-current", "page");
+  });
 
   if (!menu || !openButton) return;
 
@@ -54,6 +28,10 @@
 
   const lockScroll = function (locked) {
     document.documentElement.classList.toggle("menu-open", locked);
+  };
+
+  const isOpen = function () {
+    return typeof menu.open === "boolean" ? menu.open : menu.hasAttribute("open");
   };
 
   const openMenu = function () {
@@ -111,7 +89,6 @@
     setExpanded(false);
   });
 
-  /* Keep keyboard focus inside the modal even when native dialog cycling is inconsistent. */
   menu.addEventListener("keydown", function (event) {
     if (event.key !== "Tab") return;
 
@@ -138,7 +115,6 @@
     }
   });
 
-  /* Clicking the backdrop (the dialog element itself) closes the menu. */
   menu.addEventListener("click", function (event) {
     if (event.target === menu) closeMenu(true);
   });
@@ -150,15 +126,13 @@
   });
 
   document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && menu.hasAttribute("open")) {
-      closeMenu(true);
-    }
+    if (event.key === "Escape" && isOpen()) closeMenu(true);
   });
 
   if (window.matchMedia) {
-    const desktop = window.matchMedia("(min-width: 1040px)");
+    const desktop = window.matchMedia("(min-width: 1080px)");
     const handleChange = function (event) {
-      if (event.matches && menu.hasAttribute("open")) closeMenu(false);
+      if (event.matches && isOpen()) closeMenu(false);
     };
 
     if (typeof desktop.addEventListener === "function") {

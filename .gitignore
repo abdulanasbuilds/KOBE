@@ -3,6 +3,8 @@ yes-theory-rebuild/
 _dev/
 _shots/
 _lintsite/
+_ref/
+_ref-*.mjs
 .hallmark/shots/
 
 # Operating-system noise
