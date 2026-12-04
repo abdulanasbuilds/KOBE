@@ -83,8 +83,8 @@ The page is the source of truth: open it in Chrome, print to A4 with background 
 
 ## Verification notes
 
-The final build was rendered in Chrome at 390, 768, 1024 and 1440 pixels. Pages had no horizontal overflow, all visible images loaded, all internal links and assets resolved, and no console errors appeared. The mobile menu, story filters, copy buttons and form validation were exercised in the browser. Forms were checked for invalid and valid input states; mailto composition was checked without sending mail.
+The final build was rendered in Chrome at 320, 390, 768, 1024 and 1440 pixels. No page had horizontal overflow. All internal links, image sources and the media-kit download returned 200, and the browser console was clear. The mobile menu (open, Escape close, focus moved to the close button), story filters, copy buttons and invalid-form states were exercised. The forms validate in the browser and hand off to the visitor's mail app; no message is sent by the site.
 
-The 404 page was checked at 390 and 1440. The eight HTML pages share the same header, footer, menu, contact and metadata components.
+The eight HTML pages share the same header, footer, menu, contact and metadata components.
 
 These checks cover the current content and configuration. Re-run them after adding pages, figures or embeds.
